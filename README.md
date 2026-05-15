@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rishab Shaw 👋
 
-<!--
-**rishabshaw786/rishabshaw786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AIML Student at Narula Institute of Technology
+💻 Learning Python, DSA, Spring Boot, and AI/ML
+🚀 Interested in Backend Development and Problem Solving
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Java
+* SQL
+* Spring Boot
+* NumPy
+* Pandas
+
+## Currently Learning
+
+* DSA in Python
+* Microservices
+* Docker & Kubernetes
+
